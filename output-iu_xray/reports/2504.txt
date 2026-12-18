@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, stab wounds, XXXX.
+COMPARISON: Single view chest dated XXXX.
+FINDINGS: No focal areas of consolidation. No suspicious bony opacities. Heart size within normal limits. No pleural effusions. No pneumothorax.
+IMPRESSION: No acute cardiopulmonary abnormality.

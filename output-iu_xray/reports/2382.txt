@@ -1,0 +1,4 @@
+INDICATION: Unexplained leukocytosis, please rule out pneumonia
+COMPARISON: none
+FINDINGS: Moderate cardiomegaly with narrowed severe mediastinal contours. Been sternotomy XXXX noted. No pneumothorax. no large pleural effusions. No focal lung consolidation.
+IMPRESSION: 1. No acute cardiopulmonary abnormalities. 2. Moderate cardiomegaly without significant pulmonary edema.

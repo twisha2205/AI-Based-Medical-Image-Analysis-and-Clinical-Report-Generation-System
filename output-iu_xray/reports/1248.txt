@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with weakness.
+COMPARISON: Right rib films from XXXX.
+FINDINGS: Heart size is normal. No focal consolidations. There are degenerative changes throughout the midlower thoracic spine. No pneumothorax or pleural effusion.
+IMPRESSION: No acute cardiopulmonary findings.

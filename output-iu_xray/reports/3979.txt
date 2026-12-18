@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, dizziness, headache.
+COMPARISON: Chest 2 views XXXX, XXXX
+FINDINGS: Normal heart size. Mild unfolding and atherosclerotic calcification of the aorta. No focal air space consolidation. No pneumothorax or pleural effusion. Visualized bony structures are unremarkable in appearance.
+IMPRESSION: No acute cardiopulmonary abnormalities.

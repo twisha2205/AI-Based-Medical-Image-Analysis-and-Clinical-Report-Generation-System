@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female. Dyspnea.
+COMPARISON: None.
+FINDINGS: The cardiomediastinal silhouette is normal in size and contour. Hyperexpanded lungs without focal consolidation, pneumothorax or large pleural effusion. Normal XXXX.
+IMPRESSION: Mild lung hyperexpansion, otherwise clear.

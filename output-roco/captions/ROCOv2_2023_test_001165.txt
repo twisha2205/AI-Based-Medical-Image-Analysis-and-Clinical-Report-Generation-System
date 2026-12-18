@@ -1,0 +1,1 @@
+Axial view of an im. HDR-APBI treatment plan with overlaid dose distribution. The isodose lines color code convention is: pink = 96.0 Gy; red = 64 Gy; yellow = 48 Gy; green = 32; turquoise = 8 Gy.

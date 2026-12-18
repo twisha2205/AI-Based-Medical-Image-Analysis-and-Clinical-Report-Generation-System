@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female pre-op evaluation
+COMPARISON: Chest radiograph XXXX/XXXX.
+FINDINGS: No pneumothorax or pleural effusion. Normal cardiac contour. Clear lungs bilaterally.
+IMPRESSION: 1. No acute cardiopulmonary abnormalities.

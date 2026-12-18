@@ -1,0 +1,4 @@
+INDICATION: XXXX
+COMPARISON: Chest single frontal portable AP XXXX XXXX a.m.
+FINDINGS: Lungs are hyperexpanded bilaterally, with no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. XXXX are unremarkable.
+IMPRESSION: No acute cardiopulmonary abnormality.

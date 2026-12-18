@@ -1,0 +1,3 @@
+INDICATION: XXXX-year-old female MVA, chest pain
+FINDINGS: Lungs are clear. Heart size normal. Scattered thoracic spine spurring.
+IMPRESSION: No acute cardiopulmonary finding.

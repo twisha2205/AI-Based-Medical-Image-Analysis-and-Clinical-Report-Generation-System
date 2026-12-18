@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with XXXX and shortness of breath.
+COMPARISON: PA and lateral views of the chest from XXXX.
+FINDINGS: Heart size within normal limits. No focal airspace disease. Stable 4 mm lateral left midlung calcified granuloma. No pneumothorax or pleural effusion.
+IMPRESSION: No acute cardiopulmonary findings.

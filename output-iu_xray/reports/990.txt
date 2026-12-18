@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with altered mental status.
+COMPARISON: Two-view chest from XXXX.
+FINDINGS: Heart size within normal limits. No focal airspace consolidations. No pneumothorax or effusions.
+IMPRESSION: No acute cardiopulmonary findings.

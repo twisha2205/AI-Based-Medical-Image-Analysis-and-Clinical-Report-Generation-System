@@ -1,0 +1,3 @@
+INDICATION: XXXX infection chest pain. comparisXXXX/XXXX
+FINDINGS: Heart size and vascularity normal. Lungs are clear. No effusions or pneumothorax.
+IMPRESSION: Normal chest.

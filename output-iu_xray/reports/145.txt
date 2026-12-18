@@ -1,0 +1,3 @@
+INDICATION: dyspnea
+FINDINGS: Right costophrenic XXXX is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary XXXX are normal.
+IMPRESSION: Large right pleural effusion and patchy left lower lobe airspace disease.

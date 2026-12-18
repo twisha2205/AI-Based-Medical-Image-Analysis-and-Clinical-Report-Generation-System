@@ -1,0 +1,4 @@
+INDICATION: XXXX
+COMPARISON: XXXX
+FINDINGS: The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pneumothorax or pleural effusion.
+IMPRESSION: Negative chest.

@@ -1,0 +1,4 @@
+INDICATION: PRE-OP XXXX VENTRAL HERNIA REPAIR,COPD,XXXX,EMPHYSEMA,DYSPNEA
+COMPARISON: XXXX, XXXX.
+FINDINGS: The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. No change in a small calcified right apical granuloma. Heart and mediastinum normal.
+IMPRESSION: No active disease.

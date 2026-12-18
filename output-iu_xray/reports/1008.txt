@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male, abdominal pain and vomiting.
+COMPARISON: Chest x-XXXX XXXX, XXXX
+FINDINGS: Heart size and mediastinal contours are normal in appearance. No consolidative airspace opacities. No radiographic evidence of pleural effusion or pneumothorax. Visualized osseous structures appear intact.
+IMPRESSION: No acute cardiopulmonary abnormality.

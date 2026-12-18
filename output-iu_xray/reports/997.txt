@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, transplant workup.
+COMPARISON: Chest x-XXXX dated XXXX at XXXX hours.
+FINDINGS: Calcified mediastinal XXXX. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Degenerative changes thoracic spine.
+IMPRESSION: No acute cardiopulmonary abnormality. .

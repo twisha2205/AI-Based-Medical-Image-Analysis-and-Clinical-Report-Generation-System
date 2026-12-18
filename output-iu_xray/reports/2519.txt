@@ -1,0 +1,4 @@
+INDICATION: Shortness of breath with chest pain and dizziness
+COMPARISON: XXXX, XXXX
+FINDINGS: There is mild cardiomegaly, similar to prior exams. No focal consolidation. No visible pleural effusion or pneumothorax.
+IMPRESSION: Stable mild cardiomegaly. No acute pulmonary abnormality.

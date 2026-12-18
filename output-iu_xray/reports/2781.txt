@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old chest pain.
+COMPARISON: None available.
+FINDINGS: Normal heart. Clear lungs. No pneumothorax. No pleural effusion. Trachea is midline.
+IMPRESSION: Normal chest exam.

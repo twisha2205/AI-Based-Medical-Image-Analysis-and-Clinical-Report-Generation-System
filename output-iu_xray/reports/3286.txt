@@ -1,0 +1,4 @@
+INDICATION: chest pain , bilateral leg XXXX
+COMPARISON: XXXX, XXXX.
+FINDINGS: Lung volumes are low. The heart is large, the pulmonary XXXX are engorged. No infiltrates. XXXX opacity is present in the left midlung.
+IMPRESSION: Hypoinflation with cardiomegaly and pulmonary venous hypertension. Left mid lung focal atelectasis.

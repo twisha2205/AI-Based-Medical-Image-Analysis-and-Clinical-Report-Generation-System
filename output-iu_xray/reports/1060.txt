@@ -1,0 +1,4 @@
+INDICATION: Chest pain
+COMPARISON: XXXX, XXXX
+FINDINGS: The cardiac contours are normal. The lungs are clear. Thoracic spondylosis. Mild dextrocurvature the spine.
+IMPRESSION: No acute process.

@@ -1,0 +1,4 @@
+INDICATION: XXXX
+COMPARISON: XXXX, XXXX
+FINDINGS: The cardiac contours are normal. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.
+IMPRESSION: No acute process.

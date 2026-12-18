@@ -1,0 +1,3 @@
+INDICATION: tuberculosis +PPD
+COMPARISON: None.
+IMPRESSION: Heart size is normal lungs are clear. No evidence of tuberculosis. Minimal scoliosis.

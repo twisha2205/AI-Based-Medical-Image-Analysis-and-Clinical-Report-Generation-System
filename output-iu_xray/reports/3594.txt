@@ -1,0 +1,3 @@
+INDICATION: XXXX
+FINDINGS: The cardiomediastinal silhouette is normal. No focal airspace consolidation. No pneumothorax or pleural effusion.
+IMPRESSION: Normal chest

@@ -1,0 +1,4 @@
+INDICATION: Edema.
+COMPARISON: Radiograph Chest PA and Lateral XXXX, XXXX.
+FINDINGS: Stable cardiomegaly with vascular prominence without overt edema. No focal airspace disease. No large pleural effusion or pneumothorax. The XXXX are intact.
+IMPRESSION: Stable cardiomegaly without overt pulmonary edema.

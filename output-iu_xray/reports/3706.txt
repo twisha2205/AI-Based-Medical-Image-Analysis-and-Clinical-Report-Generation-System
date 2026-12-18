@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old woman with chest pain and dyspnea.
+COMPARISON: XXXX, XXXX
+FINDINGS: The lungs are clear, and without focal airspace opacity. The cardiomediastinal silhouette is stable from prior exam. There is no pneumothorax or large pleural effusion. Mediastinal surgical clips are again noted.
+IMPRESSION: No acute cardiopulmonary abnormality.

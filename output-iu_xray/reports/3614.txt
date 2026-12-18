@@ -1,0 +1,3 @@
+INDICATION: Dyspnea seen impression
+COMPARISON: XXXX
+FINDINGS: AP and lateral views were obtained. Bibasilar atelectasis and small left-sided pleural effusion. Stable cardiomegaly. No pneumothorax. Mild pulmonary vascular congestion.

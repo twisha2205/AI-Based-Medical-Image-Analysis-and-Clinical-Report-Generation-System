@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male, XXXX.
+COMPARISON: CT chest dated XXXX. Chest x-XXXX dated XXXX.
+FINDINGS: Stable chronic appearing left basilar opacities. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Osseous structures appear intact. Degenerative changes of the visualized thoracic spine.
+IMPRESSION: No acute cardiopulmonary abnormality.

@@ -1,0 +1,1 @@
+Visualizing the axial plane of T2w MRI as the face of a clock. Orange hatching: Pelvic diaphragm. Blue hatching: Prostate.

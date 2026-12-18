@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old XXXX, uveitis.
+COMPARISON: XXXX, XXXX.
+FINDINGS: Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, pneumothorax. No acute bony abnormality. No lymphadenopathy.
+IMPRESSION: Unremarkable examination.

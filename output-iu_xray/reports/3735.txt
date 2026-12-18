@@ -1,0 +1,4 @@
+INDICATION: Followup lung nodule
+COMPARISON: XXXX, XXXX
+FINDINGS: The cardiac contours are normal. Atherosclerotic aorta. The lungs are clear. Thoracic spondylosis.
+IMPRESSION: No acute process.

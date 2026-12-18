@@ -1,0 +1,4 @@
+INDICATION: Continued exacerbations
+COMPARISON: XXXX, XXXX.
+FINDINGS: Lung volumes remain low. No infiltrates. Heart and pulmonary XXXX are normal.
+IMPRESSION: XXXX change. Hypoinflation with no visible active cardiopulmonary disease.

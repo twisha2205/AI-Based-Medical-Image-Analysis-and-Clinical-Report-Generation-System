@@ -1,0 +1,4 @@
+INDICATION: XXXX.
+COMPARISON: XXXX.
+FINDINGS: Normal and stable cardiomediastinal contours. No pneumothorax or pleural effusions. No focal lung consolidation.
+IMPRESSION: No acute cardiopulmonary abnormality.

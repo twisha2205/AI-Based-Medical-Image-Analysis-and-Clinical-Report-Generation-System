@@ -1,0 +1,1 @@
+7 T 3D T1-MP2RAGE axial image of a test subject’s cerebrum with an isotropic voxel size of 0.7 mm. The di-electric pads can be seen on both sides

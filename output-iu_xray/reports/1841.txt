@@ -1,0 +1,4 @@
+INDICATION: cxr for XXXX placement s/p calc fx and distal tibia fx
+COMPARISON: XXXX, XXXX.
+FINDINGS: The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.
+IMPRESSION: No active disease.

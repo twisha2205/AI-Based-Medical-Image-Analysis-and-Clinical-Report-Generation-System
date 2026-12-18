@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female. Syncope.
+COMPARISON: XXXX, XXXX.
+FINDINGS: The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. T-spine osteophytes.
+IMPRESSION: Negative for acute abnormality.

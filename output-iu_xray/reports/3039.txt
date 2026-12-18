@@ -1,0 +1,4 @@
+INDICATION: XXXX vehicle accident. Mid chest pain from airbag.
+COMPARISON: None.
+FINDINGS: Normal heart size. Clear lungs. No pneumothorax or large pleural effusion.
+IMPRESSION: No acute cardiopulmonary findings.

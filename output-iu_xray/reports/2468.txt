@@ -1,0 +1,3 @@
+INDICATION: XXXX physical
+COMPARISON: XXXX, XXXX
+IMPRESSION: Stable normal heart size. Calcified aorta. Eventration right diaphragm. Scarring in the pulmonary apices. No acute findings. Thoracic spondylosis.

@@ -1,0 +1,4 @@
+INDICATION: Asthma
+COMPARISON: XXXX
+FINDINGS: Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are hyperexpanded but clear. Biapical scarring noted. No pleural effusions or pneumothoraces.
+IMPRESSION: Hyperexpanded lungs without focal air space disease.

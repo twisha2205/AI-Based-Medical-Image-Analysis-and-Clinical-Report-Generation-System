@@ -1,0 +1,4 @@
+INDICATION: Chest pain.
+COMPARISON: Chest radiograph XXXX.
+FINDINGS: Low lung volumes. XXXX normal heart size. No pneumothorax. No large effusion. No focal infiltrate.
+IMPRESSION: Low lung volumes, no acute cardiopulmonary disease.

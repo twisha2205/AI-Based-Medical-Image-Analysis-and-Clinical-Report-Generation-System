@@ -1,0 +1,3 @@
+INDICATION: XXXX
+FINDINGS: The heart is slightly large. Pulmonary XXXX are normal. No infiltrates.
+IMPRESSION: Slight cardiomegaly with no failure or pneumonia.

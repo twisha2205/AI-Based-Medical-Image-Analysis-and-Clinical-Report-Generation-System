@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with chest pain.
+COMPARISON: None.
+FINDINGS: The heart size is normal. The mediastinal contour is within normal limits. The lungs are free of any focal infiltrates. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. The XXXX are grossly normal. There is no visible free intraperitoneal air under the diaphragm.
+IMPRESSION: 1. No acute radiographic cardiopulmonary process.

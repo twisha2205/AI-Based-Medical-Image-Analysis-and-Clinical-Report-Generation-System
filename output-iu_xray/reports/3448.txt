@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with abdominal pain.
+COMPARISON: Chest x-XXXX XXXX and lateral from XXXX.
+FINDINGS: The lungs are hyperexpanded. The heart is normal in size. The pulmonary vascularity is within normal limits in appearance. No focal airspace opacities, pneumothorax or pleural effusion. A calcific density in the left midlung zone XXXX represents old granulomatous disease. No acute bony abnormalities.
+IMPRESSION: Hyperexpanded lungs with no focal airspace disease.

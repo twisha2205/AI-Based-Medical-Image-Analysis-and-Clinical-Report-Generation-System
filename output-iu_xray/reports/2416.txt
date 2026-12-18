@@ -1,0 +1,4 @@
+INDICATION: History of tuberculosis.
+COMPARISON: with comparison of outside films on CD identified with the patient's name from XXXX.
+FINDINGS: The outside x-XXXX is normal except for slight cardiomegaly.
+IMPRESSION: Heart size upper limits normal. Lungs are clear. No evidence of active tuberculosis. No change from prior exam.

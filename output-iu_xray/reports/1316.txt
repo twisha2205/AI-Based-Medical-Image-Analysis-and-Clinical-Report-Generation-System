@@ -1,0 +1,3 @@
+INDICATION: anemia.
+COMPARISON: None.
+IMPRESSION: Heart size normal. Lungs clear.

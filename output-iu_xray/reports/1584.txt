@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with XXXX, wheezing, dyspnea
+COMPARISON: Chest x-XXXX, XXXX
+FINDINGS: The lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Degenerative changes of the thoracic spine.
+IMPRESSION: Negative for acute cardiopulmonary abnormality.

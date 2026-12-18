@@ -1,0 +1,4 @@
+INDICATION: Chest pain shortness of breath.
+COMPARISON: XXXX.
+FINDINGS: Heart size is normal. The lungs are clear. No pneumothorax or pleural effusion.
+IMPRESSION: Normal chest exam.

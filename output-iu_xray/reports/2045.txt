@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old with chest pain.
+COMPARISON: None.
+FINDINGS: The heart is upper limits of normal in size. Mild tortuosity of the thoracic aorta. The lungs are clear without infiltrate. There is no effusion or pneumothorax.
+IMPRESSION: 1. No acute cardiopulmonary disease.

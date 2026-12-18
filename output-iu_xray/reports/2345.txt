@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with diabetic ketoacidosis and chest pain
+COMPARISON: Chest radiograph XXXX, XXXX
+FINDINGS: The heart size is at the upper limits of normal. The mediastinum is unremarkable. There is no pleural effusion, pneumothorax, or focal airspace disease. Mild chronic degenerative changes are present within the thoracic spine..
+IMPRESSION: No acute cardiopulmonary abnormality.

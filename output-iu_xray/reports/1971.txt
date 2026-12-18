@@ -1,0 +1,3 @@
+INDICATION: Chest pain and weakness
+COMPARISON: XXXX, XXXX
+IMPRESSION: Stable heart size, mediastinal silhouette. No overt edema. No focal consolidation, pleural effusion or pneumothorax.

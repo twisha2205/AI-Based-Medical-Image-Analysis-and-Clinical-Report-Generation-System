@@ -1,0 +1,1 @@
+Measurement of the gonial angle on CBCT images. CBCT: Cone-beam computed tomography; GA: Gonial angle; R: Right; L: Left.

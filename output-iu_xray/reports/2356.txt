@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with abdominal pain
+COMPARISON: Chest x-XXXX, XXXX.
+FINDINGS: Low lung volumes. No focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax and soft tissues grossly unremarkable
+IMPRESSION: No radiographic evidence of acute cardiopulmonary disease.

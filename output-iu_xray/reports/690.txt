@@ -1,0 +1,4 @@
+INDICATION: Shortness of breath
+COMPARISON: XXXX, XXXX
+FINDINGS: Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion.
+IMPRESSION: No acute cardiopulmonary abnormality.

@@ -1,0 +1,4 @@
+INDICATION: Routine medical exam
+COMPARISON: XXXX, XXXX
+FINDINGS: Enlarged cardiac contour, stable. Calcified vasculature. Sequelae of prior granulomatous disease. No confluent consolidation, pleural effusion, or overt pulmonary edema. Mild thoracic spondylosis.
+IMPRESSION: No acute findings. Stable cardiac enlargement.

@@ -1,0 +1,2 @@
+INDICATION: XXXX PICC catheter placement
+IMPRESSION: PICC catheter tip mid SVC. Heart size normal. Lungs clear.

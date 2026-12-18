@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old XXXX with polyarthralgia, evaluate for infection
+COMPARISON: XXXX
+FINDINGS: There are scattered calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour. Right humeral internal fixation XXXX is noted.
+IMPRESSION: No evidence of active disease.

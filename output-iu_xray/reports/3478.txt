@@ -1,0 +1,4 @@
+INDICATION: AML/bone marrow transplant workup
+COMPARISON: XXXX XXXX
+FINDINGS: Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. scoliosis.
+IMPRESSION: Clear lungs.

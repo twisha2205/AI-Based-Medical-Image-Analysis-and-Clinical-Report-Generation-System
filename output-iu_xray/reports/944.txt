@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male, preoperative evaluation.
+COMPARISON: CTA angiography abdomen and pelvis with lower extremity runoff XXXX.
+FINDINGS: Heart size and cardiomediastinal silhouette are normal. Mild tortuosity of the aorta. Low lung volumes, however lungs are grossly clear without focal airspace opacity, pleural effusion, or pneumothorax. Osseous structures grossly intact.
+IMPRESSION: Negative for acute cardiopulmonary findings.

@@ -1,0 +1,4 @@
+INDICATION: chronic XXXX
+COMPARISON: XXXX, XXXX.
+FINDINGS: Lung volumes remain XXXX. XXXX opacity is present in the right middle lobe. No focal infiltrates. Heart size normal.
+IMPRESSION: Continued hypoinflation with right middle lobe focal atelectasis.

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old with dyspnea.
+COMPARISON: XXXX.
+FINDINGS: Cardiomegaly. Interstitial opacities consistent with edema in the lower lobes. No pneumothorax. No large pleural effusion.
+IMPRESSION: Interstitial pulmonary edema.

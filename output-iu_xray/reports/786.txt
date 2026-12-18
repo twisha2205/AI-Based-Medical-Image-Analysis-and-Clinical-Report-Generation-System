@@ -1,0 +1,3 @@
+INDICATION: EVALUATE FOR METASTATIC DISEASE;Pt to have surgery for cancer on face/eye.
+COMPARISON: No comparison chest x-XXXX.
+IMPRESSION: Small calcified granulomas in in right upper lobe and left lower lobe. No suspicious appearing lung nodules seen. No acute airspace disease, effusions, or CHF.

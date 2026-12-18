@@ -1,0 +1,4 @@
+INDICATION: CP
+COMPARISON: XXXX
+FINDINGS: Lungs are clear. No pleural effusions or pneumothoraces. heart and mediastinum are stable with ectasia of the aorta. Heart size is upper limits of normal. Degenerative changes in the spine.
+IMPRESSION: Stable appearance of the chest without acute abnormality.

@@ -1,0 +1,1 @@
+Angiogram should show no blood flow in the distal aorta when the balloon is filled with the injected contrast

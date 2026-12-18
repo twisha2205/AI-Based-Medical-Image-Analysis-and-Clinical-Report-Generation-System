@@ -1,0 +1,4 @@
+INDICATION: Persistent XXXX.
+COMPARISON: None.
+FINDINGS: Clear lungs. No pneumothorax. No pleural effusion. Normal heart. Trachea is midline.
+IMPRESSION: Normal chest exam.

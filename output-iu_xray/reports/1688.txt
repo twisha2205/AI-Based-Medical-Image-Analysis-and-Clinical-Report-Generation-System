@@ -1,0 +1,4 @@
+INDICATION: chest pain
+COMPARISON: XXXX, XXXX.
+FINDINGS: Heart size is normal and cardiomediastinal contours are normal. Lungs are otherwise clear bilaterally without effusion or pneumothorax. Bony structures and soft tissues are unremarkable.
+IMPRESSION: No acute cardiopulmonary abnormality.

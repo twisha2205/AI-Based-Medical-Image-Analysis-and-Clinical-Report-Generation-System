@@ -1,0 +1,3 @@
+INDICATION: Chest pain.
+COMPARISON: XXXX.
+IMPRESSION: Normal heart size and normal mediastinal contours. Normal pulmonary vasculature. No XXXX of pleural effusions. No infiltrates. Normal X-XXXX of chest.

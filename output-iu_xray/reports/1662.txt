@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old chest pain and dyspnea.
+COMPARISON: Chest radiograph XXXX.
+FINDINGS: No focal consolidation. There are prominent interstitial markings, including focally in right upper lobe, which are similar from prior examination. No visualized pneumothorax. The heart size is normal. There are no pleural effusions.
+IMPRESSION: 1. No acute cardiopulmonary findings.

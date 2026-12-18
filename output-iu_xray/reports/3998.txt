@@ -1,0 +1,2 @@
+INDICATION: tuberculosis positive PPD
+IMPRESSION: Heart size is normal and the lungs are clear.

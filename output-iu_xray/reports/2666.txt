@@ -1,0 +1,3 @@
+INDICATION: Esoph cancer
+COMPARISON: Comparison XXXX, XXXX.
+IMPRESSION: Stable appearing hyperinflated chest. Postop changes mediastinum as before. No suspicious appearing lung nodules or acute airspace disease. No XXXX acute abnormalities since the previous chest radiograph.

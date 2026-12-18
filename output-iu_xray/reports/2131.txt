@@ -1,0 +1,4 @@
+INDICATION: The patient is a XXXX-year-old male with hiccups and XXXX.
+COMPARISON: None available.
+FINDINGS: The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal consolidations or pleural effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.
+IMPRESSION: No acute cardiopulmonary findings. .

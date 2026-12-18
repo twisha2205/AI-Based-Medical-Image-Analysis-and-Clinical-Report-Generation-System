@@ -1,0 +1,4 @@
+INDICATION: Cardiac stents, preop
+COMPARISON: None.
+FINDINGS: The cardiac contours are normal. Aortic calcification. Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.
+IMPRESSION: No acute process.

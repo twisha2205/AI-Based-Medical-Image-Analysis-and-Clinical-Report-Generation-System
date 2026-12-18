@@ -1,0 +1,1 @@
+Tumor size and distance from capsule.Measurement of tumor size (dotted line) and distance from capsule (double headed arrow) on ultrasonography images.

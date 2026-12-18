@@ -1,0 +1,3 @@
+INDICATION: EVALUATE FOR DISEASE;
+COMPARISON: No comparison chest x-XXXX.
+IMPRESSION: Slight basilar prominence of lung markings most XXXX representing some mild chronic inflammatory change. No acute airspace disease or effusions. Mediastinal contour within normal limits.

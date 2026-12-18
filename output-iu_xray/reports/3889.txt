@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with dyspnea.
+COMPARISON: None available.
+FINDINGS: Heart size is normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures appear intact.
+IMPRESSION: No acute cardiopulmonary abnormality.

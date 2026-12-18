@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with dyspnea.
+COMPARISON: None.
+FINDINGS: Normal cardiac contours. No pleural effusion or pneumothorax. Bilateral lower lobe bronchial thickening consistent with bronchitis.
+IMPRESSION: 1. Bilateral lower lobe bronchitis.

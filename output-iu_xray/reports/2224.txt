@@ -1,0 +1,4 @@
+INDICATION: Preoperative lung transplant.
+COMPARISON: Chest x-XXXX dated XXXX
+FINDINGS: Heart size, mediastinal contour, and pulmonary vasculature are within normal limits. Scattered granulomas and bilateral perihilar calcified lymph XXXX. Stable lingular scarring. No focal consolidation, large pleural effusion or pneumothorax is identified. No bony abnormality.
+IMPRESSION: 1. No acute cardiopulmonary abnormality.

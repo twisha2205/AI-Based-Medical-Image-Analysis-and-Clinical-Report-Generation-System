@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old XXXX, chest pain.
+COMPARISON: XXXX, XXXX.
+FINDINGS: Sternotomy XXXX noted. Suture material overlies the left upper lobe. Heart size within normal limits. Negative for focal pulmonary consolidation, pleural effusion or pneumothorax. Scarring left costophrenic XXXX, unchanged. Calcified granulomas noted.
+IMPRESSION: No acute abnormality.

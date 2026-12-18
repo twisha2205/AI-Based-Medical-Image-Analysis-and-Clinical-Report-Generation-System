@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, abdominal pain
+COMPARISON: Sternum radiograph XXXX, XXXX
+FINDINGS: Normal heart size. Prominent contour of the ascending aorta, consistent with ectasia. Normal mediastinal contours. No focal airspace consolidation. No pleural effusion or pneumothorax. Minimal degenerative changes of the thoracic spine.
+IMPRESSION: No acute cardiopulmonary abnormality.

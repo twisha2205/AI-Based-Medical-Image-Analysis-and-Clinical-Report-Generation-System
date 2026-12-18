@@ -1,0 +1,4 @@
+INDICATION: Preop anesthesia XXXX for temporal cancer.
+COMPARISON: None.
+FINDINGS: The cardiac contours are normal. XXXX scarring left base. The lungs are clear. Thoracic spondylosis.
+IMPRESSION: No acute preoperative process.

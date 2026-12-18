@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with XXXX onset pleuritic pain.
+COMPARISON: Chest x-XXXX on XXXX
+FINDINGS: XXXX right basal airspace opacity. The heart size and mediastinal silhouette are within normal limits for contour. No pneumothorax or pleural effusions. The XXXX are intact.
+IMPRESSION: XXXX right basilar airspace opacity.

@@ -1,0 +1,3 @@
+INDICATION: Bronchitis.
+COMPARISON: No comparison chest x-XXXX.
+IMPRESSION: Some XXXX opacities left mid lung compatible with focal subsegmental atelectasis/scarring. No acute airspace disease or effusions. Heart appears prominent. Some tortuosity thoracic aorta. Midline retrocardiac opacity suggestive of a small hiatal hernia.

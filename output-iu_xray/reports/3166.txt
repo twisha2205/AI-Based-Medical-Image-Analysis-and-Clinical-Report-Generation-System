@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with seizures
+COMPARISON: None available
+FINDINGS: Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Nodular densities consistent with chronic granulomatous disease. Bony structures appear intact.
+IMPRESSION: Negative for acute cardiopulmonary disease.

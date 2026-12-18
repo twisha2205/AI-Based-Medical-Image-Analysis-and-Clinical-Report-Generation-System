@@ -1,0 +1,4 @@
+INDICATION: Peripheral vascular disease, preoperative evaluation.
+COMPARISON: Chest x-XXXX XXXX.
+FINDINGS: The lungs and pleural spaces show no acute abnormality. Heart size and pulmonary vascularity within normal limits.
+IMPRESSION: 1. No acute pulmonary abnormality.

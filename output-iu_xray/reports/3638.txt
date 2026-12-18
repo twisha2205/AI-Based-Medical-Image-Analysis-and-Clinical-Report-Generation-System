@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with chest pain.
+COMPARISON: None.
+FINDINGS: Cardiomegaly. No pneumothorax or pleural effusion. Clear lung XXXX bilaterally.
+IMPRESSION: 1. Cardiomegaly.

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with chest pain and XXXX
+COMPARISON: XXXX
+FINDINGS: Stable cardiomediastinal silhouette with borderline cardiomegaly. No pneumothorax or large pleural effusion. No focal airspace disease. Diffuse interstitial opacities. Bony structures appear intact. Nodular densities consistent with chronic granulomatous disease.
+IMPRESSION: Negative for acute cardiopulmonary disease.

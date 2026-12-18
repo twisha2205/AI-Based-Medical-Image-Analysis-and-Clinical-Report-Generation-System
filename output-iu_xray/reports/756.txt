@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with chest pain.
+COMPARISON: None available.
+FINDINGS: Normal cardiomediastinal silhouette. No airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No acute bony abnormality.
+IMPRESSION: No acute cardiopulmonary disease.

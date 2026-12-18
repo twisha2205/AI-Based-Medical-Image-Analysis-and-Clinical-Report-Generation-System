@@ -1,0 +1,3 @@
+INDICATION: ,786.2 XXXX cxr
+COMPARISON: at XXXX
+IMPRESSION: 1. Low lung volumes 2. Lungs appear clear 3. Heart and pulmonary XXXX are normal 4. Pleural spaces are clear

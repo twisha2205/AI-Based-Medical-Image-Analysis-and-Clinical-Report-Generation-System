@@ -1,0 +1,4 @@
+INDICATION: Chest pain
+COMPARISON: None available
+FINDINGS: The cardiomediastinal silhouette is normal in size and appearance. There is no pneumothorax or pleural effusion. The lung zones are clear. There are no bony abnormalities
+IMPRESSION: Unremarkable chest.

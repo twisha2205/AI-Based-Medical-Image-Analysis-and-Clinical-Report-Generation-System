@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with chest pain.
+COMPARISON: CT C-spine on XXXX.
+FINDINGS: Normal cardiac contours. Clear lung XXXX bilaterally. No pneumothorax or pleural effusion.
+IMPRESSION: No acute cardiopulmonary abnormalities.

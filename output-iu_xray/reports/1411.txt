@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with XXXX.
+COMPARISON: Comparison is XXXX to chest radiograph examination dated XXXX.
+FINDINGS: The cardiomediastinal silhouette is within normal limits for appearance. No focal areas of pulmonary consolidation. No pneumothorax. No pleural effusion. Mild degenerative changes of the thoracic spine.
+IMPRESSION: No acute cardiopulmonary process. .

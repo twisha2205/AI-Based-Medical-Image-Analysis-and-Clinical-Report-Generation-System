@@ -1,0 +1,2 @@
+INDICATION: ppd reactive
+IMPRESSION: No active disease.

@@ -1,0 +1,3 @@
+INDICATION: Pneumonia one XXXX ago with left-sided crackles
+COMPARISON: XXXX, XXXX
+IMPRESSION: XXXX left effusion in the left lateral costophrenic recess. Minimal residual left lung base airspace disease. Stable heart size, moderately enlarged and tortuous calcified aorta. Clear right lung.

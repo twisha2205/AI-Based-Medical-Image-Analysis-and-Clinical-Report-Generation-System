@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with XXXX.
+COMPARISON: Two-view chest from XXXX.
+FINDINGS: Heart size within normal limits. Mild hyperinflation of the lungs. Mild pectus excavatum deformity. Stable left mid lung calcified granuloma. No focal airspace disease. No pneumothorax or effusions.
+IMPRESSION: Changes of chronic lung disease with no acute cardiopulmonary finding.

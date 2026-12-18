@@ -1,0 +1,3 @@
+INDICATION: Right pneumothorax.
+COMPARISON: XXXX, XXXX
+IMPRESSION: Recurrent right pneumothorax, complete collapse of the right lung, near 100%. Right-to-left mediastinal shift is present, suggesting XXXX physiology.

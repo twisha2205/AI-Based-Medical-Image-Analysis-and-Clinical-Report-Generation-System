@@ -1,0 +1,4 @@
+INDICATION: Chest pain.
+COMPARISON: None.
+FINDINGS: Mediastinal contours are within normal limits. Heart size is within normal limits. No focal consolidation, pneumothorax or pleural effusion.
+IMPRESSION: No acute cardiopulmonary abnormality.

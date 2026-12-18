@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with shortness of breath.
+COMPARISON: Portable chest from XXXX.
+FINDINGS: Moderate cardiomegaly. Bibasilar and perihilar interstitial opacities. No pneumothorax. No pleural effusions.
+IMPRESSION: Cardiomegaly and mild interstitial pulmonary edema.

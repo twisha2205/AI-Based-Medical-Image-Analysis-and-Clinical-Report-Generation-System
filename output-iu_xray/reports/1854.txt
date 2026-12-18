@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male. Chest pain. HIV.
+COMPARISON: XXXX, XXXX.
+FINDINGS: The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Negative for acute displaced rib fracture.
+IMPRESSION: Negative for acute abnormality.

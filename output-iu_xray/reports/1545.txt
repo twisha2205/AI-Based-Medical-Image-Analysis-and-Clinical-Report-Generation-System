@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male, chronic XXXX.
+COMPARISON: Chest x-XXXX dated XXXX.
+FINDINGS: No focal areas of consolidation. No pneumothorax. Heart size within normal limits. No pleural effusions. Osseous structures intact.
+IMPRESSION: No acute cardiopulmonary abnormality. .

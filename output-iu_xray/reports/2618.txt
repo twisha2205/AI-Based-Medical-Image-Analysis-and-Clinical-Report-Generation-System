@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old with Left-sided chest pain
+COMPARISON: NONE
+FINDINGS: Normal cardiomediastinal contours. No pneumothorax or large pleural effusions. Small focal retrocardiac lung opacity.
+IMPRESSION: Small left retrocardiac opacity, may represent minimal atelectasis or small focus of airspace disease.

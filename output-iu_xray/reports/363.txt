@@ -1,0 +1,4 @@
+INDICATION: XXXX distress
+COMPARISON: none
+FINDINGS: Normal cardiomediastinal contours. No focal consolidation or pleural effusions. No pneumothorax.
+IMPRESSION: No acute cardiopulmonary abnormalities.

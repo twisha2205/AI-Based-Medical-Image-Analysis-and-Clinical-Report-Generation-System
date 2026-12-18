@@ -1,0 +1,3 @@
+INDICATION: XXXX
+COMPARISON: Chest CT dated XXXX
+IMPRESSION: 1. There is minimal streaky opacity in the posterior lungs, possibly cyst, scarring, or pneumonia. 2. Heart size and pulmonary XXXX appear normal 3. Mediastinal contours are normal

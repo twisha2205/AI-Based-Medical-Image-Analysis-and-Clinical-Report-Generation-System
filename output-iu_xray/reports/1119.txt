@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with chest pain.
+COMPARISON: None.
+FINDINGS: Low lung volumes with bronchovascular crowding. Sequela of prior granulomatous disease. Otherwise lungs clear. Heart size normal. Stable severe L1 XXXX deformity.
+IMPRESSION: Low lung volumes with bronchovascular crowding, no acute cardiopulmonary finding.

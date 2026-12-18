@@ -1,0 +1,4 @@
+INDICATION: XXXX yr old female with dyspnea.
+COMPARISON: Chest radiograph on XXXX.
+FINDINGS: Normal cardiac contour. Clear lung XXXX bilaterally. No pleural effusion or pneumothorax. Degenerative seen throughout cervical spine.
+IMPRESSION: No acute cardiopulmonary abnormalities.

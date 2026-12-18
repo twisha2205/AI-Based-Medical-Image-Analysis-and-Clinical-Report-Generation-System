@@ -1,0 +1,4 @@
+INDICATION: Preop inguinal hernia.
+COMPARISON: XXXX.
+FINDINGS: Normal heart size. Clear lungs. No large pleural effusion. No pneumothorax.
+IMPRESSION: No acute cardiopulmonary abnormality.

@@ -1,0 +1,3 @@
+INDICATION: Pt POD 6 s/p XXXX to open VHR with chest pain and occasional dyspnea.
+FINDINGS: Lung volumes are XXXX. XXXX opacities are present in both lung bases. A hiatal hernia is present. Heart and pulmonary XXXX are normal.
+IMPRESSION: Hypoinflation with bibasilar focal atelectasis.

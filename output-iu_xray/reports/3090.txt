@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male status post MVC.
+COMPARISON: XXXX XXXX/XXXX, chest radiograph XXXX/XXXX.
+FINDINGS: Normal cardiac contour. Right sided pleural effusion. Clear left lung XXXX. No pneumothorax.
+IMPRESSION: 1. Right sided pleural effusion.

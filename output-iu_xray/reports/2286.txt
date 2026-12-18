@@ -1,0 +1,3 @@
+INDICATION: XXXX-year-old male with weakness
+FINDINGS: Chronic-appearing XXXX opacities are unchanged and represent emphysema. Heart size is normal. No large pleural effusions. No pneumothorax. No focal airspace opacities.
+IMPRESSION: No acute cardiopulmonary abnormalities.

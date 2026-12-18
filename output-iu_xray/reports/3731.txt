@@ -1,0 +1,4 @@
+INDICATION: XXXX and XXXX
+COMPARISON: XXXX
+FINDINGS: Lungs are clear. Heart and mediastinum appear normal. No pleural effusion or pneumothorax.
+IMPRESSION: Negative chest

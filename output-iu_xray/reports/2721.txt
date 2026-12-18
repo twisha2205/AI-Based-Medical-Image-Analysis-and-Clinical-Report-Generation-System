@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old, preop carotid endarterectomy.
+COMPARISON: AP chest XXXX/XXXX, report only. Image not currently available.
+FINDINGS: Heart size at the upper limits of normal. There are scattered calcified granulomas. No focal airspace consolidation, large effusion, or appreciable pneumothorax. Tortuous, unfolded to descending aorta. Calcified aortic XXXX. XXXX curvature of the thoracic spine. Exaggerated kyphosis. XXXX are diffusely osteopenic. Multilevel degenerative changes of the thoracic spine with minimal anterior XXXX loss of several vertebral bodies.
+IMPRESSION: Chronic changes without acute cardiopulmonary findings.

@@ -1,0 +1,4 @@
+INDICATION: Positive PPD
+COMPARISON: XXXX
+FINDINGS: The heart is normal in size. The mediastinum is unremarkable. The lungs are clear.
+IMPRESSION: No evidence of active disease

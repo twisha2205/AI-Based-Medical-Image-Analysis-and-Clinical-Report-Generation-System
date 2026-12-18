@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, chronic XXXX
+COMPARISON: Chest x-XXXX XXXX, XXXX
+FINDINGS: Normal heart size mediastinal contours. No focal airspace consolidation. No pneumothorax or pleural effusion. Stable, mild dextro curvature of the spine.
+IMPRESSION: No acute cardiopulmonary abnormality.

@@ -1,0 +1,3 @@
+INDICATION: XXXX pacemaker XXXX for pneumothorax
+COMPARISON: yesterday
+IMPRESSION: No pneumothorax. Pacemaker defibrillator tips in the right atrium, right ventricle and a coronary vein. Heart size normal. Lungs are clear.

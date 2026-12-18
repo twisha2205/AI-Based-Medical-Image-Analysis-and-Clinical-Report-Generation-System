@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with pleuritic chest pain
+COMPARISON: Chest 2 views. XXXX.
+FINDINGS: Lungs are clear. Heart size normal. No pneumothorax.
+IMPRESSION: Clear lungs. No acute cardiopulmonary abnormality. .

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with shortness of breath
+COMPARISON: XXXX
+FINDINGS: The heart size and mediastinal contours appear within normal limits. No focal airspace consolidation, pleural effusion or pneumothorax. No acute bony abnormalities.
+IMPRESSION: No acute cardiopulmonary findings.

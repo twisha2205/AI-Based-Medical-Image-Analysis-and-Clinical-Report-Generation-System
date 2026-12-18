@@ -1,0 +1,1 @@
+Safety margin between tumor and segment border.

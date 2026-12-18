@@ -1,0 +1,4 @@
+INDICATION: The patient is a XXXX-year-old male who suffered a XXXX.
+COMPARISON: None available.
+FINDINGS: The trachea is midline. The cardiomediastinal silhouette is normal. The lungs are clear, without evidence of focal infiltrate or effusion. There is no pleural effusion or pneumothorax. The visualized bony structures reveal no acute abnormalities.
+IMPRESSION: No acute cardiopulmonary abnormalities. .

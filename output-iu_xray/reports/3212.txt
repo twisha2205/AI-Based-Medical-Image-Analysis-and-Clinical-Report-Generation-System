@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with mitomyopathy and tachycardia
+COMPARISON: Chest x-XXXX, XXXX
+FINDINGS: Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Bony thorax grossly unremarkable.
+IMPRESSION: Negative for acute cardiopulmonary abnormality.

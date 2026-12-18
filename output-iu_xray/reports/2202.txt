@@ -1,0 +1,2 @@
+INDICATION: XXXX loss. Atypical tuberculosis infection
+IMPRESSION: Heart size is normal and lungs are clear.

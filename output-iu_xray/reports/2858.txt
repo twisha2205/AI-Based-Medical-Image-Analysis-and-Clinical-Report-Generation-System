@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old chest pain.
+COMPARISON: XXXX, XXXX.
+FINDINGS: Heart size normal. Tortuous aorta. Sequela primary granulomatous disease. Lungs clear. Minimal spurring in the thoracic spine.
+IMPRESSION: No acute cardiopulmonary finding.

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female presenting with DKA
+COMPARISON: XXXX
+FINDINGS: The heart size and mediastinal contours appear within normal limits. There are low lung volumes with left basilar subsegmental atelectasis. No focal airspace consolidation, effusions or pneumothorax. No acute bony abnormalities.
+IMPRESSION: No acute cardiopulmonary findings.

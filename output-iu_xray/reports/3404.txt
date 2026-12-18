@@ -1,0 +1,4 @@
+INDICATION: chronic XXXX; left mastectomy
+COMPARISON: XXXX
+FINDINGS: The heart is normal in size. The mediastinum is stable. There are postsurgical changes of the left breast. The lungs are clear.
+IMPRESSION: No acute disease.

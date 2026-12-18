@@ -1,0 +1,2 @@
+INDICATION: chest pain
+IMPRESSION: Heart size is normal and lungs are clear. No effusions, pneumonia, or pneumothorax.

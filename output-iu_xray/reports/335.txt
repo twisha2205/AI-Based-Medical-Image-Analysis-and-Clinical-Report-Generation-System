@@ -1,0 +1,4 @@
+INDICATION: Shortness of breath.
+COMPARISON: AP and lateral view the chest on XXXX, XXXX.
+FINDINGS: A left-sided hemodialysis catheter is in XXXX with its distal tip at the right atrium. The cardiac silhouette and mediastinal contours are within normal limits. There is no focal opacity. There is no pneumothorax. No large pleural effusion.
+IMPRESSION: Stable position of the left-sided hemodialysis catheter otherwise no acute cardiopulmonary disease.

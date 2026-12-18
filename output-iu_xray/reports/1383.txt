@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, XXXX, known right pleural effusion.
+COMPARISON: Chest radiographs XXXX 10 and CT chest with contrast XXXX.
+FINDINGS: There is significant interval decrease in right middle and right lower lobe opacification. Persistent small right pleural effusion and XXXX XXXX atelectasis. No pneumothorax. Stable appearance of the cardiomediastinal silhouette. No acute bone abnormality.
+IMPRESSION: 1. Improved right mid lung and right basilar consolidation. 2. Decreasing right pleural effusion.

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with chest pain.
+COMPARISON: AP portable chest radiograph XXXX; PA and lateral chest radiographs XXXX.
+FINDINGS: The heart size and cardiomediastinal silhouette are normal. There is no focal airspace opacity, pleural effusion or pneumothorax. The bony structures are normal.
+IMPRESSION: No acute cardiopulmonary finding.

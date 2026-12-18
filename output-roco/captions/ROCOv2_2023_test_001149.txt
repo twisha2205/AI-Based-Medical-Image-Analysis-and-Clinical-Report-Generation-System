@@ -1,0 +1,1 @@
+Glioblastomas show decreased ADC values (black arrow) on the ADC map due to increased cell density. In the center of the tumour, the ADC values are higher. This is explained by the necrotic center that is characteristic for glioblastomas

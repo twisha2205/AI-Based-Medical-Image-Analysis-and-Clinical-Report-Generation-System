@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with hyperviscosity syndrome, rule out infiltrate
+COMPARISON: XXXX, XXXX p.m.
+FINDINGS: Heart size borderline enlarged. Stable cardiomediastinal silhouette. No pneumothorax or large pleural effusion. No focal airspace disease. Low lung volumes. Nodular densities consistent with chronic granulomatous disease. Bony structures appear intact. Mild degenerative disease of the thoracic spine.
+IMPRESSION: Negative for acute cardiopulmonary disease.

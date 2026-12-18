@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with asthma flare.
+COMPARISON: Chest x-XXXX XXXX and lateral from XXXX.
+FINDINGS: Stable mild thoracic levoscoliosis. Stable cardiomegaly. Multiple scattered round calcific densities XXXX represent old granulomatous disease. No pneumothorax or pleural effusion. No focal consolidation. Moderate degenerative changes of the thoracic spine.
+IMPRESSION: Stable cardiomegaly with no focal airspace disease.

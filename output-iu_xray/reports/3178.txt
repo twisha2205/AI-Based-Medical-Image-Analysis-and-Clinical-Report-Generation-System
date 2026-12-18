@@ -1,0 +1,3 @@
+INDICATION: Short of breath, left shoulder pain
+COMPARISON: CT chest XXXX, XXXX
+IMPRESSION: Heart size within normal limits. Dense mitral annular calcification. Tortuous and ectatic, atherosclerotic aorta. No edema. Lungs mildly hyperinflated. There is left basilar scarring. No XXXX consolidation, pleural effusion or pneumothorax.

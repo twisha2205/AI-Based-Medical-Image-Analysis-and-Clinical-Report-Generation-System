@@ -1,0 +1,3 @@
+INDICATION: chest pain
+FINDINGS: Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.
+IMPRESSION: Clear lungs.

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with epigastric pain.
+COMPARISON: 8 XXXX 08.
+FINDINGS: Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.
+IMPRESSION: No acute cardiothoracic abnormality.

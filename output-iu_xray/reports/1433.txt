@@ -1,0 +1,4 @@
+INDICATION: Preop knee surgery
+COMPARISON: XXXX, XXXX
+FINDINGS: The cardiac contours are normal. Mild atherosclerosis. The lungs are clear. Thoracic spondylosis.
+IMPRESSION: No acute preoperative findings.

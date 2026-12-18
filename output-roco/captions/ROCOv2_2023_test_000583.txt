@@ -1,0 +1,1 @@
+Colorwash of the proton isodose distribution on an axial slice at the level of the heart. The red represents the high prescribed dose intended for the target at risk for breast cancer, green mid-level dose, and blue low dose of the proton dose

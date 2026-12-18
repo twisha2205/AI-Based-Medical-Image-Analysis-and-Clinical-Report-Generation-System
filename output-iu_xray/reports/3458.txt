@@ -1,0 +1,4 @@
+INDICATION: Chest pain
+COMPARISON: XXXX at XXXX
+FINDINGS: The lungs are clear. The heart pulmonary XXXX are normal. The pleural spaces are clear. Mediastinal contours are normal.
+IMPRESSION: No acute cardiopulmonary disease

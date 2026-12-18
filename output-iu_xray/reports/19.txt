@@ -1,0 +1,4 @@
+INDICATION: XXXX, preop for abdominal aortic aneurysm repair
+COMPARISON: CT chest angiography, XXXX
+FINDINGS: Heart size is normal. There is tortuosity of the thoracic aorta, stable compared with prior. No focal airspace disease or effusion. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.
+IMPRESSION: No acute cardiopulmonary process.

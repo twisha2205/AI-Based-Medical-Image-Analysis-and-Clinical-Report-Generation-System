@@ -1,0 +1,4 @@
+INDICATION: Chest pain
+COMPARISON: XXXX
+FINDINGS: Normal cardiomediastinal contours. No pneumothorax, pleural effusions or focal lung consolidation.
+IMPRESSION: No acute cardiopulmonary abnormality.

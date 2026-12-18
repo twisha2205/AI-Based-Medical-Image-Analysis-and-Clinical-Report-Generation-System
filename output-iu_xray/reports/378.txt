@@ -1,0 +1,2 @@
+INDICATION: acute mental status change Chest x-XXXX for placement
+IMPRESSION: Minimal atelectasis right base. No evidence of tuberculosis. Heart size is normal.

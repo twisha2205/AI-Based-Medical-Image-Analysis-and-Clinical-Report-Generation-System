@@ -1,0 +1,4 @@
+INDICATION: COPD, asthma, cancer
+COMPARISON: XXXX, XXXX
+FINDINGS: Stable borderline enlarged cardiac contour. Calcified mediastinal lymph XXXX. Prominent right paratracheal stripe. Emphysema. No active pulmonary disease. Mild spondylosis.
+IMPRESSION: Stable appearance of the chest, see above.

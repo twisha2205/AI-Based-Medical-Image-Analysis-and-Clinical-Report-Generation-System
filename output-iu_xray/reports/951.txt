@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old XXXX with chest pain.
+COMPARISON: CT thorax and chest radiograph from XXXX and XXXX, respectively.
+FINDINGS: Normal heart. Clear lungs. No pneumothorax. No pleural effusion.
+IMPRESSION: Normal chest exam.

@@ -1,0 +1,4 @@
+INDICATION: XXXX XXXX female. Evaluate for metastatic disease
+COMPARISON: Chest 2 views. XXXX
+FINDINGS: Lungs are clear. No focal airspace consolidation or pleural effusion. Heart size is normal. No pneumothorax. Calcified lymph XXXX.
+IMPRESSION: Clear lungs. No acute cardiopulmonary abnormality. .

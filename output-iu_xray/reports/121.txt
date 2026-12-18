@@ -1,0 +1,4 @@
+INDICATION: Correlation with ventilation/perfusion scan, chest pain, elevated CCK levels.
+COMPARISON: None.
+FINDINGS: Heart size and vascularity normal. Lungs are clear. No effusions. No pneumothorax. Visualized osseous structures unremarkable.
+IMPRESSION: Normal chest.

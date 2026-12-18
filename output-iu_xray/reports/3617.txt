@@ -1,0 +1,4 @@
+INDICATION: XXXX.
+COMPARISON: PA and lateral view of the chest from XXXX, XXXX.
+FINDINGS: The cardiac silhouette and mediastinal contours are within normal limits. There is no focal opacity. There is no pneumothorax. There is no large pleural effusion.
+IMPRESSION: No acute cardiopulmonary disease.

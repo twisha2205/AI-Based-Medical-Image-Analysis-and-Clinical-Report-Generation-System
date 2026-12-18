@@ -1,0 +1,3 @@
+INDICATION: chest pain
+COMPARISON: None.
+IMPRESSION: Heart size is normal and lungs are clear.

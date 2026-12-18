@@ -1,0 +1,4 @@
+INDICATION: Preop XXXX
+COMPARISON: XXXX
+FINDINGS: The cardiac silhouette and mediastinum size are within normal limits. There is no pulmonary edema. There is no focal consolidation. There are no XXXX of pleural effusion. There is no evidence of pneumothorax.
+IMPRESSION: No acute abnormality.

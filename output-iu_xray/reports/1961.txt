@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old woman with chest pain and shortness of breath..
+COMPARISON: Portable chest radiograph dated XXXX, XXXX..
+FINDINGS: Stable cardiomegaly with significantly low lung volumes and associated bronchovascular crowding and bibasilar atelectasis. No definite pleural effusion, consolidation, or pneumothorax identified. No acute bony abnormality.
+IMPRESSION: Limited examination with stable cardiomegaly and low lung volumes without acute cardiopulmonary abnormality identified.

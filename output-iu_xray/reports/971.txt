@@ -1,0 +1,4 @@
+INDICATION: The patient is a XXXX-year-old female with XXXX and XXXX. History of asthma.
+COMPARISON: Chest 2 views XXXX, XXXX
+FINDINGS: Normal heart size mediastinal contours. No focal airspace consolidation. No hyperexpansion of the lungs. No pleural effusion or pneumothorax.
+IMPRESSION: No acute cardiopulmonary abnormality.

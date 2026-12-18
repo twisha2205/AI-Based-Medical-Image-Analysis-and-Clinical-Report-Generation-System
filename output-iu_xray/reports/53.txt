@@ -1,0 +1,4 @@
+INDICATION: Dizziness, hypoxia.
+COMPARISON: PA and lateral views of the chest on XXXX, XXXX.
+FINDINGS: There extremely low lung volumes. there is right basilar opacity. There is no pneumothorax. There is no large pleural effusion. Cardiac silhouette and mediastinal contours are within normal limits.
+IMPRESSION: Low lung volumes with right basilar atelectasis. Otherwise, no acute cardiopulmonary disease.

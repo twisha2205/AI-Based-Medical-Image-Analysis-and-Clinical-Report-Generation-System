@@ -1,0 +1,3 @@
+COMPARISON: XXXX pa/lat cxr,V76.10 BREAST SCREENING UNSPEC,no hx ca or implants
+FINDINGS: The heart is normal in size. The mediastinum is unremarkable. Atherosclerotic calcifications of the aortic XXXX are noted. The lungs are clear.
+IMPRESSION: No acute disease.

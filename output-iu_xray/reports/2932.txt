@@ -1,0 +1,4 @@
+INDICATION: pre op and findings of DVT
+COMPARISON: chest x-XXXX, 2 views from XXXX.
+FINDINGS: The trachea is midline. The cardiomediastinal silhouette is normal in contour and unchanged in comparison to prior exams. The lungs are clear with no evidence of acute infiltrate or effusion. There is no pneumothorax. The visualized bony structures reveal no acute abnormalities.
+IMPRESSION: No acute cardiopulmonary abnormality.

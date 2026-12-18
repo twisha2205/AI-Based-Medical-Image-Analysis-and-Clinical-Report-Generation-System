@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old pregnant woman with chest pain, palpitations, shortness of breath.
+COMPARISON: Chest x-XXXX XXXX, XXXX.
+FINDINGS: Heart and mediastinum within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax.
+IMPRESSION: No acute abnormality.

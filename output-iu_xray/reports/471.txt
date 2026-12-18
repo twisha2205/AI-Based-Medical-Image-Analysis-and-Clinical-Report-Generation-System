@@ -1,0 +1,3 @@
+INDICATION: XXXX, XXXX
+FINDINGS: The heart is normal in size. The mediastinum is unremarkable. Mild pectus excavatum deformity is noted. The lungs are clear.
+IMPRESSION: No acute disease.

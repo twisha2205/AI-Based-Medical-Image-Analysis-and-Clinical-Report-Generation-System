@@ -1,0 +1,4 @@
+INDICATION: Preop, neck infection.
+COMPARISON: Chest radiograph from XXXX, XXXX.
+FINDINGS: Cardiac silhouette and mediastinal contours are within this. There is no opacity. There is no pneumothorax. No large pleural effusion. Hyperlucent right apex with hyperinflation consistent with emphysematous changes.
+IMPRESSION: Emphysematous changes without acute cardiopulmonary disease.

@@ -1,0 +1,4 @@
+INDICATION: Hx of chest pain ..no XXXX
+COMPARISON: XXXX common XXXX.
+FINDINGS: The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. No change calcified aorticopulmonary XXXX node.
+IMPRESSION: No active disease.

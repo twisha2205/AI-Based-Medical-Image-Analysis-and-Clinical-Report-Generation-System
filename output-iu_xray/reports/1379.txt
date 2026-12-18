@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with XXXX.
+COMPARISON: None available.
+FINDINGS: Heart size is within normal limits. No focal airspace disease. No pneumothorax or effusion.
+IMPRESSION: No acute cardiopulmonary findings.

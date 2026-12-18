@@ -1,0 +1,4 @@
+INDICATION: dyspnea
+COMPARISON: XXXX, XXXX.
+FINDINGS: The heart is large. Lung volumes are XXXX. XXXX opacity persists in the right midlung. No focal infiltrates.
+IMPRESSION: Persistent cardiomegaly. Right midlung scar. No visible acute failure or pneumonia.

@@ -1,0 +1,4 @@
+INDICATION: chest pain
+COMPARISON: XXXX, XXXX.
+FINDINGS: The lungs are XXXX. XXXX opacities are present in the right costophrenic XXXX. No focal infiltrates. Heart size normal.
+IMPRESSION: Findings of COPD with right costophrenic XXXX focal atelectasis.

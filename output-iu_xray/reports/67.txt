@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old, MVA, chest pain
+COMPARISON: None.
+FINDINGS: There are low volumes with bronchovascular crowding. No focal infiltrate or effusion. Heart and mediastinal contours within normal limits. No displaced fracture identified.
+IMPRESSION: Low volumes with bronchovascular crowding. No acute abnormality.

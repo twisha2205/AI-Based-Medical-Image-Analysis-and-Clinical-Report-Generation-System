@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with COPD, XXXX, vomiting, and elevated white blood cell XXXX.
+COMPARISON: CT chest XXXX, XXXX
+FINDINGS: Normal heart size and mediastinal contours. Calcified aortic XXXX. No focal airspace consolidation. No pleural effusion or pneumothorax. Visualized osseous structures are unremarkable appearance.
+IMPRESSION: No acute or XXXX pulmonary abnormality.

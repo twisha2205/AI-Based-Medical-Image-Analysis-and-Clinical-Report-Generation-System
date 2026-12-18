@@ -1,0 +1,4 @@
+INDICATION: A XXXX-year-old female follow-up XXXX acquired pneumonia.
+COMPARISON: PA and lateral chest from XXXX 73
+FINDINGS: There is a XXXX airspace opacity in the left upper lung. Heart size within normal limits. Mild calcification of the aortic XXXX. No pneumothorax or pleural effusions.
+IMPRESSION: XXXX airspace opacity in the left upper lung which may represent streaky atelectasis or resolving pneumonia.

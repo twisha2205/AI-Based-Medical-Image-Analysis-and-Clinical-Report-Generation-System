@@ -1,0 +1,3 @@
+INDICATION: XXXX dyspnea
+COMPARISON: None.
+IMPRESSION: Heart size normal. Lungs clear. No edema or effusions.

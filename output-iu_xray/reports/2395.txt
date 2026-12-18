@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old with dyspnea.
+COMPARISON: None.
+FINDINGS: Normal cardiomediastinal contours. Lungs are clear. No pneumothorax.
+IMPRESSION: No acute cardiopulmonary abnormalities.

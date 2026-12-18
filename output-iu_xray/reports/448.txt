@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female, pregnant.
+COMPARISON: Portable chest from XXXX.
+FINDINGS: Heart size is within normal limits. No focal airspace consolidations. No pneumothorax or pleural effusion.
+IMPRESSION: No acute cardiopulmonary findings.

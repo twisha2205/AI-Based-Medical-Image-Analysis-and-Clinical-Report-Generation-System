@@ -1,0 +1,3 @@
+INDICATION: Preop for cholecystectomy, history of XXXX apnea
+FINDINGS: The heart is normal in size. The mediastinum is unremarkable. Mild granulomatous sequela are noted. The lungs are grossly clear.
+IMPRESSION: No acute disease.

@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old with chest pain
+COMPARISON: None.
+FINDINGS: Lungs are clear. No focal infiltrate or effusion. No pneumothorax. Heart and mediastinal contours within normal limits. Visualized osseous structures intact.
+IMPRESSION: No acute cardiopulmonary disease.

@@ -1,0 +1,4 @@
+INDICATION: XXXX
+COMPARISON: None.
+FINDINGS: Heart size normal. Lungs are clear. XXXX are normal. No pneumonia, effusions, edema, pneumothorax, adenopathy, nodules or masses.
+IMPRESSION: Normal chest

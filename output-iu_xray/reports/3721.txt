@@ -1,0 +1,4 @@
+INDICATION: Shortness of breath.
+COMPARISON: Radiographs of the chest from XXXX, XXXX.
+FINDINGS: Streaky opacity is noted within the left lung base which may represent focal area of atelectasis. Right lung is grossly clear. Cardiac silhouette and mediastinal contours are within normal limits. There is no pneumothorax. No large pleural effusion.
+IMPRESSION: Left lower lobe atelectasis otherwise no acute cardiopulmonary disease.

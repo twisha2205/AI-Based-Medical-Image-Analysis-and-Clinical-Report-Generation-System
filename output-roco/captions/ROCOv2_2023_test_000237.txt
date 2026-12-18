@@ -1,0 +1,1 @@
+Measurement example for a patient with high-grade extracranial ICA stenosis on the right side. SI (signal inentsity) ratio = mean SI-contralesional:mean SI-lesional = 233.77:181.38 = 1.289

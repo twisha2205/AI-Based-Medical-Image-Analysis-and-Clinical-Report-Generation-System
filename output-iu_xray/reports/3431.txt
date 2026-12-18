@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with XXXX.
+COMPARISON: None available.
+FINDINGS: Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures grossly intact.
+IMPRESSION: No acute cardiopulmonary abnormality.

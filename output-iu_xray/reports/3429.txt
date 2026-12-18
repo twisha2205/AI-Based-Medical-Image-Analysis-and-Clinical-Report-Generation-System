@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with XXXX onset of XXXX.
+COMPARISON: None available.
+FINDINGS: Low lung volumes. Heart size normal. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures appear intact. Left humeral head bone anchors.
+IMPRESSION: No acute cardiopulmonary abnormality.

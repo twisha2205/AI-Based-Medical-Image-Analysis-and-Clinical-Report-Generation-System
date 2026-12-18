@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with dyspnea.
+COMPARISON: None.
+FINDINGS: Cardiac silhouette is normal in size. Normal mediastinal contour and pulmonary vasculature. The lungs are without focal airspace consolidation, large pleural effusion, or pneumothoraces.
+IMPRESSION: No acute cardiopulmonary findings.

@@ -1,0 +1,3 @@
+INDICATION: Colorectal mass, evaluate for lung mass
+FINDINGS: The heart is normal in size. The mediastinum is stable. Calcified right paratracheal lymph XXXX are seen. Aorta is atherosclerotic. The lungs are mildly hypoinflated without focal consolidation. There is no pleural effusion.
+IMPRESSION: No acute disease.

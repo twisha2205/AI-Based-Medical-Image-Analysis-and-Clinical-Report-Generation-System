@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with chest pain.
+COMPARISON: Chest radiograph from XXXX.
+FINDINGS: Heart and mediastinum are within normal limits. No focal consolidation. No large pleural effusion or pneumothorax. No acute bony abnormality.
+IMPRESSION: 1. No acute cardiopulmonary findings.

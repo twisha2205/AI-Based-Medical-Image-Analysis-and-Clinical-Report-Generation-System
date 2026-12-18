@@ -1,0 +1,4 @@
+INDICATION: Chest pain.
+COMPARISON: XXXX at XXXX p.m.
+FINDINGS: Normal heart. Clear lungs. Stable calcified granuloma left midlung. No pneumothorax. No pleural effusion. Midline trachea.
+IMPRESSION: Normal chest exam.

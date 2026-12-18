@@ -1,0 +1,4 @@
+INDICATION: Syncope
+COMPARISON: none
+FINDINGS: Normal cardiomediastinal contours. Hyperexpansion of the lungs with flattening of the diaphragm. No focal lung consolidation, pneumothorax or pleural effusions.
+IMPRESSION: No cardiopulmonary abnormality.

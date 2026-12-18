@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male, productive XXXX.
+COMPARISON: Chest x-XXXX XXXX, XXXX
+FINDINGS: Normal heart size and mediastinal contours. No focal air space opacities. No pleural effusion. Visualized osseous structures are unremarkable.
+IMPRESSION: No acute cardiopulmonary abnormality.

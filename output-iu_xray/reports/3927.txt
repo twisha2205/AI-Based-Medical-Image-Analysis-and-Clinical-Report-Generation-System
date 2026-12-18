@@ -1,0 +1,3 @@
+INDICATION: Status post aortic stent
+COMPARISON: XXXX, XXXX
+IMPRESSION: Stable position of the aortic stent with a normal cardiac silhouette and clear lungs.

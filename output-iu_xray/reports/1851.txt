@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with XXXX and dyspnea.
+COMPARISON: Chest radiographs from XXXX.
+FINDINGS: Heart size is normal. No focal airspace consolidations. No pneumothorax or effusion. No acute osseous findings.
+IMPRESSION: No acute cardiopulmonary findings. .

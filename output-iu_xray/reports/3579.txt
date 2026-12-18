@@ -1,0 +1,4 @@
+INDICATION: Chronic XXXX, history pleural effusion, COPD.
+COMPARISON: XXXX, XXXX
+FINDINGS: Interval resolution of the left pleural effusion. Lungs are grossly clear. Postsurgical changes from CABG are noted. No pneumothorax or pleural effusion. No acute bony abnormalities are visualized.
+IMPRESSION: No acute cardiopulmonary abnormality.

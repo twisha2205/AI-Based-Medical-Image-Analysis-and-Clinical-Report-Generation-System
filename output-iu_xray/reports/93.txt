@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with chest pain
+COMPARISON: Chest CT, XXXX.
+FINDINGS: Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Negative for pneumoperitoneum. Mild degenerative changes of the thoracic spine.
+IMPRESSION: Negative for acute cardiopulmonary abnormality.

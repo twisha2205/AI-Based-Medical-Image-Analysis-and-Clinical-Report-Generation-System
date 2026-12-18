@@ -1,0 +1,3 @@
+INDICATION: XXXX-year-old female with chest pain.
+FINDINGS: Stable mild cardiomegaly. No pneumothorax, pleural effusion, or focal airspace disease. Bony structures intact. Right humeral head bone anchor.
+IMPRESSION: Stable mild cardiomegaly without acute cardiopulmonary abnormality.

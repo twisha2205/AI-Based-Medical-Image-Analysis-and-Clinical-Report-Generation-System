@@ -1,0 +1,4 @@
+INDICATION: COPD, XXXX;
+COMPARISON: CT chest XXXX XXXX
+FINDINGS: The heart is normal in size. The mediastinum is stable. Innumerable XXXX bilateral nodules are identified, most of which appear calcified on XXXX examination. There is no acute infiltrate or effusion. XXXX lingular scarring and/or atelectasis.
+IMPRESSION: No acute disease.

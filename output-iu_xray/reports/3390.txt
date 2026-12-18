@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old male with XXXX
+COMPARISON: None available
+FINDINGS: The lungs are clear. There is no focal airspace consolidation. No pleural effusion or pneumothorax. Normal cardiomediastinal silhouette.
+IMPRESSION: No evidence of active disease.

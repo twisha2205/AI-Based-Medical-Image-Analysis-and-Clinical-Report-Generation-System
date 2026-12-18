@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with asthma and dyspnea.
+COMPARISON: None.
+FINDINGS: Normal heart size. No focal airspace consolidation, pneumothorax, pleural effusion, or pulmonary edema. No focal bony abnormality.
+IMPRESSION: No acute cardiopulmonary disease.

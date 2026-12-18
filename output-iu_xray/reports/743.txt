@@ -1,0 +1,3 @@
+INDICATION: Hep C,hepatocellular cancer
+COMPARISON: No comparison chest x-XXXX.
+IMPRESSION: Slightly prominent basilar interstitial markings may be related to stigmata of chronic liver disease. No acute airspace consolidation or effusions. Mediastinal contour within normal limits for patient's age. No suspicious appearing lung nodules are identified.

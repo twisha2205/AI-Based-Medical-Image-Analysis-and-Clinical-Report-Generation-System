@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old woman with wheezing and dyspnea..
+COMPARISON: Single AP chest radiograph dated XXXX, XXXX..
+FINDINGS: Compared to prior examination, XXXX stent has been removed. Cardiomediastinal silhouette is stable and within normal limits. Stable mild atherosclerotic calcifications of the aortic XXXX are noted. There are mildly low lung volumes without focal consolidation, pneumothorax, or effusion identified. No acute bony abnormality seen.
+IMPRESSION: Interval removal of XXXX stent without acute cardiopulmonary abnormality.

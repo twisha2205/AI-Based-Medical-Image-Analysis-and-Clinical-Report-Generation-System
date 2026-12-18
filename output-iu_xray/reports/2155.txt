@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with chest pain
+COMPARISON: PA and lateral chest radiograph XXXX/XXXX the
+FINDINGS: Low lung volumes noted. The heart size is within normal limits. Pulmonary vasculature is unremarkable. No focal consolidations, effusions, or pneumothoraces.
+IMPRESSION: Low lung volumes without acute cardiopulmonary abnormality.

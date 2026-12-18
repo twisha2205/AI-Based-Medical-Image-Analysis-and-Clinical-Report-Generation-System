@@ -1,0 +1,4 @@
+INDICATION: Dyspnea
+COMPARISON: None available
+FINDINGS: The cardiomediastinal silhouette is normal in size and appearance. No pleural effusion or pneumothorax. Lungs are clear.
+IMPRESSION: Normal chest.

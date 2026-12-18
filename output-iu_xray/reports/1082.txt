@@ -1,0 +1,4 @@
+INDICATION: XXXX year old female with abdominal pain.
+COMPARISON: Chest x-XXXX XXXX and lateral from XXXX.
+FINDINGS: Stable cardiomegaly. Stable tortuosity of the aorta. No focal airspace opacities, pneumothorax or pleural effusion. Mild degenerative changes of the thoracic spine.
+IMPRESSION: Stable cardiomegaly with clear lungs.

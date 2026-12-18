@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with COPD and worsening dyspnea.
+COMPARISON: Two-view chest from XXXX.
+FINDINGS: Heart size is normal. No focal airspace disease. Emphysema. Bibasilar pleural scarring. No pneumothorax or effusion.
+IMPRESSION: No acute cardiopulmonary finding.

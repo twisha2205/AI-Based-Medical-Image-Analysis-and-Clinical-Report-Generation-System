@@ -1,0 +1,3 @@
+INDICATION: XXXX-year-old male, tachycardia, rule out pulmonary infiltrates.
+COMPARISON: Portable chest dated XXXX.
+IMPRESSION: Stable right-sided cardiac XXXX generator. Interval placement of right internal jugular central venous catheter with tip approximating the low SVC. No evidence of pneumothorax. Generalized low lung volumes. Bibasilar and right midlung pulmonary opacities, XXXX atelectatic changes. Stable cardiomediastinal silhouette. .

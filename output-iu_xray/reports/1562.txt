@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female with dyspnea
+COMPARISON: Chest x-XXXX, 8 XXXX
+FINDINGS: Low lung volumes with magnified appearance of the heart, XXXX normal heart size. Negative for consolidation, effusion, or pneumothorax. Bony thorax and soft tissues grossly unremarkable.
+IMPRESSION: Negative for acute cardiopulmonary abnormality.

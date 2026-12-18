@@ -1,0 +1,4 @@
+INDICATION: GERM CELL TUMOR BMT W/U LAB;
+COMPARISON: XXXX
+FINDINGS: The heart is normal in size. The mediastinum is unremarkable. The chest XXXX is in satisfactory position. There is no pneumothorax. The lungs are clear.
+IMPRESSION: No acute disease.

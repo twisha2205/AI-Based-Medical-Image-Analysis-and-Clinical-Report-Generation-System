@@ -1,0 +1,3 @@
+INDICATION: Sarcoidosis
+COMPARISON: XXXX, XXXX
+IMPRESSION: Clear lungs. No discrete adenopathy or significant scarring. No active pulmonary disease.

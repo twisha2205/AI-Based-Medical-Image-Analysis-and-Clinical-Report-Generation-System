@@ -1,0 +1,4 @@
+INDICATION: chest pain
+COMPARISON: XXXX, XXXX.
+FINDINGS: Heart size remains slightly large. Pulmonary XXXX are normal. Aorta tortuous.
+IMPRESSION: XXXX change. No active cardiopulmonary disease.

@@ -1,0 +1,3 @@
+INDICATION: sob
+FINDINGS: Lung volumes are low. Bibasilar consolidation and bilateral costophrenic XXXX blunting are present. Heart size normal. Pulmonary XXXX normal. Shunt tubing traverses the entire image from top to XXXX.
+IMPRESSION: Bibasilar airspace disease and bilateral pleural fluid.

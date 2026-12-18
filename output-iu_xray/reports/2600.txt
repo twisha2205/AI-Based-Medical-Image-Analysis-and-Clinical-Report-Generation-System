@@ -1,0 +1,4 @@
+INDICATION: XXXX, pre-op
+COMPARISON: XXXX, XXXX.
+FINDINGS: The heart and lungs have XXXX XXXX in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Note XXXX of placement of a retention XXXX in the lower cervical spine.
+IMPRESSION: No active disease.

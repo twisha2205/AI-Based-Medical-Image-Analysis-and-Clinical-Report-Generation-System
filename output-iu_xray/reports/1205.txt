@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old with dyspnea. Preop for bariatric studies.
+COMPARISON: None.
+FINDINGS: Normal heart size. Clear lungs without pneumothorax or pleural effusion.
+IMPRESSION: Normal chest exam.

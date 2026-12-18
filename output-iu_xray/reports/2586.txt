@@ -1,0 +1,3 @@
+INDICATION: XXXX. Preop exam
+COMPARISON: with no comparison XXXX film there is a comparison CT scan XXXX
+IMPRESSION: Lungs are clear. Heart size normal. Dilated aorta secondary to aortic dissection.

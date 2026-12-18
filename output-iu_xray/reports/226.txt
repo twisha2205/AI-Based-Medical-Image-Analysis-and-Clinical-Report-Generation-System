@@ -1,0 +1,4 @@
+INDICATION: Preop anesthesia XXXX
+COMPARISON: None.
+FINDINGS: The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.
+IMPRESSION: No acute process.

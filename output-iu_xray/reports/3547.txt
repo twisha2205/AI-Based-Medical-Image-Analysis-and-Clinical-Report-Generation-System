@@ -1,0 +1,4 @@
+INDICATION: Chest pain right arm pain
+COMPARISON: XXXX
+FINDINGS: Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces. Degenerative changes in the thoracic spine.
+IMPRESSION: No acute cardiopulmonary process.

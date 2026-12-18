@@ -1,0 +1,4 @@
+INDICATION: XXXX distress
+COMPARISON: none
+FINDINGS: Normal cardiomediastinal contours. Low lung volumes with minimal left basilar opacities. No pneumothorax or pleural effusions.
+IMPRESSION: Minimal left basilar atelectasis versus infiltrate. Low lung volumes.

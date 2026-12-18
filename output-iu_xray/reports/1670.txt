@@ -1,0 +1,4 @@
+INDICATION: Chest pain.
+COMPARISON: None.
+FINDINGS: Both lungs are clear and expanded. Heart and mediastinum normal. XXXX-A-XXXX XXXX has its tip at the caval atrial junction.
+IMPRESSION: No active disease.

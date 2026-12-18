@@ -1,0 +1,4 @@
+INDICATION: XXXX-year-old female end-stage renal disease, peripheral edema and shortness of breath.
+COMPARISON: XXXX, XXXX.
+FINDINGS: Central vascular prominence and diffuse bilateral interstitial and alveolar opacities. Left basilar airspace opacities. No pneumothorax. Heart size XXXX large. XXXX unremarkable. No large pleural effusion.
+IMPRESSION: XXXX pulmonary edema and left basilar atelectasis/airspace disease.

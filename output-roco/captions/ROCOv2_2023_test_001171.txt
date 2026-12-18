@@ -1,0 +1,1 @@
+Example of D W vs. slice number for a sample patient. The curve represents the water-equivalent diameter D W computed for each slice.

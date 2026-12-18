@@ -1,0 +1,3 @@
+INDICATION: XXXX-year-old female, XXXX, XXXX
+FINDINGS: Heart size within normal limits. No alveolar consolidation, no findings of pleural effusion or pulmonary edema. No pneumothorax.
+IMPRESSION: No acute findings
