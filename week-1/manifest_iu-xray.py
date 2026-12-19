@@ -1,9 +1,9 @@
 from pathlib import Path
 import pandas as pd
 
-ROOT = Path(r"C:\Users\DELL\Desktop\AI-Based-Medical-Image-Analysis-and-Clinical-Report-Generation-System\dataset\iu_xray\images")
+ROOT = Path(r"C:\Users\DELL\Desktop\AI-Based-Medical-Image-Analysis-and-Clinical-Report-Generation-System\dataset\iu_xray")
 CSV_DIR = ROOT                      
-IMG_DIR = ROOT / "images"
+IMG_DIR = ROOT / "images" / "images_normalized"
 OUT = Path(__file__).resolve().parent / "output"
 (OUT / "reports").mkdir(parents=True, exist_ok=True)
 
